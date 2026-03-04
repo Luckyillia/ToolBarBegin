@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+      xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+            android:id="@+id/action_favorite"
+            android:title="Ustawienia"
+            android:icon="@drawable/baseline_favorite_border_24"
+            app:showAsAction="always" />
+
+    <!-- Opcja 1: Ustawienia (Schowana w trzech kropkach) -->
+    <item
+            android:id="@+id/action_settings"
+            android:title="Ustawienia"
+            app:showAsAction="never" />
+
+    <!-- Opcja 2: Informacje (Schowana) -->
+    <item
+            android:id="@+id/action_info"
+            android:title="Informacje"
+            app:showAsAction="never" />
+
+    <!-- Opcja 3: Zamknij (Schowana) -->
+    <item
+            android:id="@+id/action_exit"
+            android:title="Zamknij"
+            app:showAsAction="never" />
+
+    <item
+            android:id="@+id/action_red"
+            android:title="Red"
+            app:showAsAction="never" />
+    <item
+            android:id="@+id/action_green"
+            android:title="Green"
+            app:showAsAction="never" />
+    <item
+            android:id="@+id/action_blue"
+            android:title="Blue"
+            app:showAsAction="never" />
+
+
+    <item
+            android:id="@+id/action_image"
+            android:title="Image"
+            android:checkable="true"
+            app:showAsAction="never" />
+
+
+</menu>
