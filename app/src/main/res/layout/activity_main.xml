@@ -19,6 +19,16 @@
             app:popupTheme="@style/ThemeOverlay.AppCompat.Light"/>
 
     <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Licznik: 0"
+            android:id="@+id/counter"/>
+    <Button
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Dodaj"
+            android:id="@+id/addBtn"/>
+    <TextView
             android:id="@+id/infoText"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"

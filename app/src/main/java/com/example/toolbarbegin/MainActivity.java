@@ -2,16 +2,13 @@ package com.example.toolbarbegin;
 
 import android.graphics.Color;
 import android.view.View;
-import android.widget.ImageView;
-import android.widget.LinearLayout;
+import android.widget.*;
 import androidx.annotation.NonNull;
 import androidx.appcompat.app.AppCompatActivity;
 import android.os.Bundle;
 import android.view.Menu;
 import android.view.MenuInflater;
 import android.view.MenuItem;
-import android.widget.TextView;
-import android.widget.Toast;
 import androidx.constraintlayout.widget.ConstraintLayout;
 
 public class MainActivity extends AppCompatActivity {
@@ -20,6 +17,7 @@ public class MainActivity extends AppCompatActivity {
     private LinearLayout layout;
     private ImageView imageView;
     private boolean isFavorite = false;
+    private int count = 0;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -28,7 +26,13 @@ public class MainActivity extends AppCompatActivity {
         layout = findViewById(R.id.bg);
         imageView = findViewById(R.id.imageView);
         infoText = findViewById(R.id.infoText);
+        Button addBtn = findViewById(R.id.addBtn);
+        TextView counter = findViewById(R.id.counter);
         setSupportActionBar(findViewById(R.id.my_toolbar));
+        addBtn.setOnClickListener(view ->{
+            count++;
+            counter.setText("Licznik: "+count);
+        });
     }
 
     // 1. Metoda tworząca menu na ekranie
@@ -100,6 +104,10 @@ public class MainActivity extends AppCompatActivity {
             } else {
                 imageView.setVisibility(View.GONE);
             }
+        }
+        else if (id == R.id.action_reset) {
+            count = 0;
+            counter.set
         }
 
 

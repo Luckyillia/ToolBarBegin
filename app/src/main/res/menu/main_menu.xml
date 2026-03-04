@@ -47,4 +47,11 @@
             app:showAsAction="never" />
 
 
+    <item
+            android:id="@+id/action_reset"
+            android:title="Reset"
+            android:checkable="true"
+            app:showAsAction="never" />
+
+
 </menu>
